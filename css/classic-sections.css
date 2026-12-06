@@ -1,0 +1,155 @@
+/* ==========================================================================
+   Classic sections — DevOps (docker whale) and Machine Learning / Tech Stack
+   These two sections are the original design, untouched. Their own styles
+   live in devops.css and android-elastic.css; this file only restores the
+   original base styles they relied on (from index.css) and the "Core Stack"
+   chips (from header-extras.css), scoped so nothing else on the page changes.
+   ========================================================================== */
+
+/* base styles from the original index.css, scoped to these sections */
+.devops,
+.android-elastic {
+	font-family: Calibri, sans-serif;
+	font-size: 16px;
+	line-height: normal;
+	text-align: left;
+}
+.devops *:not(.docker-overlay, .docker-overlay *),
+.android-elastic * {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	color: yellow;
+}
+.devops img:not(.docker-overlay img),
+.android-elastic img {
+	display: inline;
+	max-width: none;
+}
+.android-elastic h2 { font-size: 1.5em; font-weight: bold; }
+.devops h4 { font-size: 1em; font-weight: bold; }
+.devops .server-wrapper { padding: 1vw; }
+.devops .server-wrapper > * { color: darkblue; }
+.devops #devops-integration img { padding: 1vw; }
+
+/* ---------- terminal + integrations inside the docker whale ---------- */
+/* same box as #docker (100vh tall, 800×600 gif, centred) so % = position in the gif */
+.docker-overlay {
+	position: absolute;
+	top: 0;
+	left: 50vw;
+	height: 100vh;
+	aspect-ratio: 100 / 100;
+	transform: translateX(-50%);
+	pointer-events: none;
+	font-family: var(--sans);
+	line-height: 1.6;
+	color: var(--text);
+}
+.docker-overlay__panel {
+	position: absolute;
+	left: 47%;               /* centre of the whale's body */
+	top: 42%;                /* just below its back */
+	width: min(56%, 92vw);
+	transform: translateX(-50%);
+	display: flex;
+	flex-direction: column;
+	gap: 0.8vh;
+	pointer-events: auto;
+}
+.docker-overlay .terminal {
+	background: rgba(10, 10, 36, 0.86);
+	border-color: rgba(255, 255, 255, 0.18);
+	box-shadow: 0 20px 40px -18px rgba(0, 0, 0, 0.6);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+}
+.docker-overlay .terminal__body { height: 17vh; padding: 0.7rem 1rem; font-size: 0.74rem; line-height: 1.6; }
+.docker-overlay .integrations { justify-content: center; gap: 0.4rem; }
+.docker-overlay .integrations > .mono { color: var(--text); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); }
+.docker-overlay .chip { background: rgba(0, 0, 51, 0.6); border-color: rgba(255, 255, 255, 0.22); color: var(--text); padding: 0.35rem 0.75rem; font-size: 0.78rem; }
+.docker-overlay .chip:hover { background: var(--accent); color: var(--ink); }
+.docker-overlay .chip--logo img { width: 16px; height: 16px; }
+@media (max-width: 820px) {
+	/* the whale is wider than the screen here, so centre on the screen instead */
+	.docker-overlay__panel { left: 50%; }
+}
+
+/* ---------- Tech stack chips (from the original header-extras.css) ---------- */
+.hx-stack {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 9px;
+    max-width: 34rem;
+    margin-top: 26px;
+}
+
+.hx-stack--section {
+    position: absolute;
+    left: 50%;
+    bottom: 5vh;
+    transform: translateX(-50%);
+    justify-content: center;
+    align-items: center;
+    max-width: 78vw;
+    margin-top: 0;
+    gap: 10px;
+    z-index: 5;
+}
+
+.hx-stack--section .hx-stack__title {
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.android-elastic .hx-stack__title {
+    width: 100%;
+    font-family: Montserrat, Calibri, sans-serif;
+    font-size: 0.66rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(240, 255, 255, 0.9);
+    text-shadow: 0 1px 3px rgba(20, 14, 32, 0.65);
+    margin-bottom: 2px;
+}
+.android-elastic .hx-stack__title b { color: rgba(240, 255, 255, 0.9); }
+
+.android-elastic .hx-chip {
+    font-family: Montserrat, Calibri, sans-serif;
+    font-size: 0.75rem;
+    line-height: 1;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+    color: #eafcff;
+    padding: 7px 13px;
+    border: 1px solid rgba(175, 238, 238, 0.38);
+    border-radius: 999px;
+    background: rgba(31, 22, 46, 0.45);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    animation: hx-fade-up 0.55s ease both;
+    transition: transform 0.25s ease, border-color 0.25s ease,
+        background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.android-elastic .hx-chip:hover {
+    transform: translateY(-3px);
+    border-color: aqua;
+    background: rgba(0, 255, 255, 0.12);
+    box-shadow: 0 6px 18px rgba(0, 255, 255, 0.18);
+}
+
+.hx-chip:nth-child(2) { animation-delay: 1.05s; }
+.hx-chip:nth-child(3) { animation-delay: 1.13s; }
+.hx-chip:nth-child(4) { animation-delay: 1.21s; }
+.hx-chip:nth-child(5) { animation-delay: 1.29s; }
+.hx-chip:nth-child(6) { animation-delay: 1.37s; }
+.hx-chip:nth-child(7) { animation-delay: 1.45s; }
+.hx-chip:nth-child(8) { animation-delay: 1.53s; }
+.hx-chip:nth-child(9) { animation-delay: 1.61s; }
+.hx-chip:nth-child(10) { animation-delay: 1.69s; }
+.hx-chip:nth-child(11) { animation-delay: 1.77s; }
+.hx-chip:nth-child(12) { animation-delay: 1.85s; }
