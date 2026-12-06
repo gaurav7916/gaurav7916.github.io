@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Gaurav Gupta</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700;800&display=swap">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/loader.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/header-extras.css">
+    <link rel="stylesheet" href="./css/samurai-glass.css">
+    <link rel="stylesheet" href="./css/frontend.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/flower.css">
+    <link rel="stylesheet" href="./css/backend.css">
+    <link rel="stylesheet" href="./css/devops.css">
+    <link rel="stylesheet" href="./css/android-elastic.css">
+    <link rel="stylesheet" href="./css/automation.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="icon" href="./favicon.ico" type="image/ico">
+</head>
+<body>
+    <div id="loading-page">
+        <div class="loading">
+            <span>Loading...</span>
+        </div>
+    </div>
+<header id="large-header">
+    <canvas id="demo-canvas"></canvas>
+        <div id="img-samurai-animate" class="img-samurai-animate">
+            <div class="samurai-glass">
+                <img class="avatar-image" src="./img/general/gaurav.png" alt="Gaurav Gupta" usemap="#image-map"/>
+                <span class="samurai-glass__glint" aria-hidden="true"></span>
+                <span class="samurai-glass__hit" aria-hidden="true"></span>
+            </div>
+        </div>
+        <div id="img-samurai-scroll" class="img-samurai-scroll">
+            <div class="samurai-glass">
+                <img class="avatar-image" src="./img/general/gaurav.png" alt="Gaurav Gupta" usemap="#image-map"/>
+                <span class="samurai-glass__glint" aria-hidden="true"></span>
+                <span class="samurai-glass__hit" aria-hidden="true"></span>
+            </div>
+        </div>
+        <img id="img-plane-animate" class="img-plane-animate" src="./img/general/paperplane.png" alt="Paper Plane Image" />
+        <img id="img-plane-scroll" class="img-plane-scroll" src="./img/general/paperplane.png" alt="Paper Plane Image" />
+    
+    <p style="text-align:center;" id="MyClockDisplay" class="clock" onload="showTime()"></p>
+          
+        <map name="image-map">
+                <area target="_self" coords="161,161,188,0,0,0,118,88,94,255,0,0,10,21,25,130,90,88,128,64,64,128,98,112,0,0,0,0,0,0,40,23,22,109,109,109,130,99,113,73,70,64,121,69,105" shape="poly">
+        </map>
+        <div id="intro">
+               <div class="icons-container">
+                <div class="pop"></div>
+                <div class="cross"></div>
+                <div class="light"></div>
+                <div class="sparkle"></div>
+              </div>
+            <h1>Gaurav Gupta</h1>
+            <h2>An Engineer with multiple skills ranging<br>from AI/ML Software Engineer to Full-Stack Developer</h2>
+            <h2>See Also:
+                <em><a target="_blank" class="links-shine"
+                        href="https://www.urbandictionary.com/define.php?term=Gaurav">Gaurav</a></em>, 
+                <em><a target="_blank" class="links-shine"
+                        href="https://www.urbandictionary.com/define.php?term=go-getter">Go-getter</a></em>
+            </h2>
+            <h2>About Me: 
+                <a target="_blank" class="links-shine"
+                            href="https://github.com/gaurav7916"> Github</a>, 
+                <a target="_blank" class="links-shine"
+                            href="https://www.linkedin.com/in/gaurav-gupta-00647b167"> LinkedIn</a>
+            </h2>
+        </div>
+        
+        <div class="hx-actions hx-actions--top">
+            <button type="button" class="hx-btn hx-btn--primary" data-hx-scroll=".frontend">
+                <span class="hx-btn__inner">
+                    View Projects
+                    <span class="hx-btn__count" data-hx-project-count>7</span>
+                </span>
+            </button>
+            <a class="hx-btn" href="mailto:gauravgupta7916@gmail.com">
+                <span class="hx-btn__inner">
+                    <svg class="hx-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"></rect>
+                        <path d="M3 6.5l9 6.5 9-6.5"></path>
+                    </svg>
+                    Get in touch
+                </span>
+            </a>
+        </div>
+
+        <button type="button" class="hx-scroll-cue" data-hx-scroll=".frontend" aria-label="Scroll to explore">
+            <span class="hx-scroll-cue__label">Scroll to explore</span>
+            <span class="hx-scroll-cue__mouse"><span class="hx-scroll-cue__wheel"></span></span>
+        </button>
+    </canvas>
+</header>
+    <section class="frontend">
+        <canvas id="visualization"></canvas>
+        <canvas id="particles-canvas"></canvas>
+        <div class="left-side">
+            <div class="cover-circle" id="cover-amplify">
+                <img src="./img/frontend/adflogo.png" />
+                <p>Application<br>Development<br>Framework</p>
+            </div>
+            <div class="cover-circle" id="cover-react">
+                <img src="./img/frontend/react.svg" />
+                <p>React</p>
+            </div>
+            <div class="cover-circle" id="cover-firebase-auth">
+                <img src="./img/frontend/machinelearning.png" />
+                <p>Machine<br>Learning</p>
+            </div>
+            <div class="cover-circle" id="cover-firebase-cloud-fns">
+                <img src="./img/gcp/firebase/cloudfunctions/Light.svg" />
+                <p>Cloud</p>
+            </div>
+            <div class="cover-circle" id="cover-ADF">
+                <img src="./img/frontend/adf.png" />
+                <p>JDeveloper</p>
+            </div>
+            <div class="cover-circle" id="cover-serverless">
+                <img src="./img/frontend/NextJS.png" />
+                <p>NextJS</p>
+            </div>
+            <div class="cover-circle" id="cover-npm-package">
+                <img src="./img/frontend/npm.svg" />
+                <p>React Components as npm packages</p>
+            </div>
+            <div class="cover-circle" id="cover-JS">
+                <img src="./img/frontend/javascript-39395.png" />
+                <p>JS, HTML and CSS</p>
+            </div>
+        </div>
+        
+        <div class="right-side">
+            <div>
+            <div class="middle">
+                <h2>PROJECTS</h2>
+            </div>
+            <br>
+            <ul class="project-list">
+              <li><b><a target="_blank" style="color: blue;" href="https://github.com/gaurav7916/ImageGenerator">Text to Image Generator using OpenAI CLIP model</a></b></li>
+              <li><b><a target="_blank" style="color: blue;" href="https://github.com/gaurav7916/Image-Colorizer-Project">Image/Video Colorizer using OpenCV and TensorFlow</a></b></li>
+              <li><b><a target="_blank" style="color: blue;" href="https://github.com/gaurav7916/RAG_Chatbot/tree/main">RAG Chatbot using Transformers, FAISS, Llama</a></b></li>  
+              <li><b><a target="_blank" style="color: blue;" href="https://huggingface.co/spaces/gg3554/Maze_Generator_and_Solver">Maze Generator and Solver using Java</a></b></li>  
+              <li><b><a target="_blank" style="color: blue;" href="https://huggingface.co/spaces/gg3554/Multi_Agent_RL_Table_Tennis">Multi Agent Reinforcement Learning Game</a></b></li>  
+              <li><b><a target="_blank" style="color: blue;" href="https://github.com/gaurav7916/Gemini-Chatbot/tree/main">Gemini AI Chatbot</a></b></li>
+              <li><b><a target="_blank" style="color: blue;" href="https://github.com/gaurav7916/text_summarizer">Text Summarizer Using HuggingFace</a></b></li>
+              <li><b><a target="_blank" style="color: blue;" href="https://gaurav7916.github.io/password-generator-using-React">Password Generator using React</a></b></li>
+              <li><b><a target="_blank" style="color: blue;" href="https://github.com/gaurav7916/Digit_Predictor">MNIST Digit Predictor</a></b></li>
+              <li><b><a target="_blank" style="color: blue;" href="https://gaurav7916.github.io/ems.github.io">Employee Management System</a></b></li>
+            </ul>
+            </div>
+        </div> 
+    </section>
+    <section class="backend">
+        <div id="waves">
+            <img src="./img/general/wave.png" style="width: 100%; height: 40vh;" />
+        </div>
+        <div class="cover-boat" id="boat-node">
+            <div class="boat-content">
+                <div class="boat-icons">
+                     <img src="./img/backend/webstack.png" style="transform: scale(1.2);" />
+                </div>
+                <div class="boat-text">
+                     <h2>Web Stack</h2>
+                    <ul>
+                        <li>JavaScript, Ajax, Ojet, Html, CSS</li>
+                        <li>React, NextJS, Bootstrap, Jquery</li>
+                        <li>Technologies and tools to build and run web apps</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="cover-boat" id="boat-python">
+            <div class="boat-content">
+                <div class="boat-icons" style="margin: 10px 0px;">
+                    <img src="./img/backend/python.svg" style="width: 100px;transform: scale(1.2);" />
+                </div>
+                <div class="boat-text">
+                    <h2>Python</h2>
+                    <ul>
+                        <li>Data & Sentiment Analysis</li>
+                        <li>Generative AI, RAG, NLP</li>
+                        <li>Machine Learning Models</li>
+                        <li>Deep Learning, FastAPI</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="cover-boat" id="boat-nosql">
+            <div class="boat-content">
+                <div class="boat-icons">
+                     <img src="./img/devops/cicdflow.svg" style="transform: scale(1.2);" />
+                </div>
+                <div class="boat-text">
+                    <h2>CI-CD Pipeline</h2>
+                    <ul>
+                        <li>Selenium</li>
+                        <li>Typescript</li>
+                        <li>Scalable, Dockerized & CI-CD configured Node.js servers </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="cover-boat" id="boat-sql">
+            <div class="boat-content">
+                <div class="boat-icons">
+                    <img src="./img/backend/mysql.svg" />
+                    <img src="./img/backend/postgresql.svg" />
+                </div>
+                <div class="boat-text">
+                    <h2>SQL Databases</h2>
+                    <ul>
+                        <li>MySQL</li>
+                        <li>PostgreSQL</li>
+                        <li>PLSQL</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+         
+         <div id="bgr">
+            <div id="lake">
+              <div id="sploutch">
+                <div class="drop"></div>
+                <div id="ripples">
+                  <div class="ripple"></div>
+                  <div class="ripple"></div>
+                </div>
+                <div id="splashes">
+                  <div class="splash"></div>
+                  <div class="splash"></div>
+                  <div class="splash"></div>
+                </div>
+            </div>
+        </div>
+                    
+    </section>
+    <section class="devops">
+        <div id="docker-water"></div>
+        <img id="docker" src="./img/devops/docker3.gif" />
+        <img id="containers" src="./img/devops/containers.png" />
+        <div id="devops-integration">
+            <img id="githubactions" src="./img/devops/githubactions.svg" />
+            <img id="jira" src="./img/devops/jira.svg" />
+            <img id="gitlabcicd" src="./img/devops/gitlabcicd.svg" />
+        </div>
+        <div class="server-wrapper" id="server-node">
+            <img src="./img/backend/nodejs.svg" />
+            <h4>Dockerized Node.js Servers</h4>
+        </div>
+        <div class="server-wrapper" id="server-python">
+            <img src="./img/backend/python.svg" />
+            <h4>ML, NLP, Deep Learning</h4>
+        </div>
+    </section>
+    <section class="android-elastic">
+        <div id="android-elastic-headings">
+            <h2 style="margin-right:9rem; margin-top:3rem;">Machine Learning</h2>
+            <h2 style="margin-right:6rem; margin-top:3rem;">Tech Stack</h2>
+        </div>
+        <img id="rotated-android" src="./img/android/nlp.png" />
+        <img class="stack-logos" id="java" src="./img/elastic/javalogo.png" />
+        <img class="stack-logos" id="javascript" src="./img/elastic/javascript.png" />
+        <img class="stack-logos" id="jet" src="./img/elastic/react_icon.png" />
+        <img class="nlp" id="nlp" src="./img/android/nlp.gif"/>
+        <canvas id="neural"></canvas>
+        <div class="hx-stack hx-stack--section" aria-label="Core tech stack">
+            <span class="hx-stack__title"><b>Core Stack</b></span>
+            <span class="hx-chip">Python, R</span>
+            <span class="hx-chip">Java, C++</span>
+            <span class="hx-chip">PyTorch, TensorFlow</span>
+            <span class="hx-chip">AI/ML, Deep Learning</span>
+            <span class="hx-chip">NLP, RAG, CNN</span>
+            <span class="hx-chip">JavaScript, Next.js</span>
+            <span class="hx-chip">React</span>
+            <span class="hx-chip">TypeScript</span>
+            <span class="hx-chip">AWS, Docker, CI/CD</span>
+            <span class="hx-chip">SQL/PLSQL</span>
+            <span class="hx-chip">LLMs, FastAPI</span>
+        </div>
+    </section>
+  <footer style="background-image: linear-gradient(180deg, #000033 0%, black 100%);">
+      <div class="flower">
+        <div class="f-wrapper">
+            <div class="flower__line"></div>
+            <div class="f">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__leaf flower__leaf--7"></div>
+                <div class="flower__leaf flower__leaf--8 flower__fall-down--yellow"></div>
+            </div>
+        </div>
+        
+        <div class="f-wrapper f-wrapper--2">
+            <div class="flower__line"></div>
+            <div class="f">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__leaf flower__leaf--7"></div>
+                <div class="flower__leaf flower__leaf--8 flower__fall-down--pink"></div>
+            </div>
+        </div>
+        
+        <div class="f-wrapper f-wrapper--3">
+            <div class="flower__line"></div>
+            <div class="f">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__leaf flower__leaf--7"></div>
+                <div class="flower__leaf flower__leaf--8 flower__fall-down--purple"></div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <span class="rippleeffect r1"></span>
+            <span class="rippleeffect r2"></span>
+            <span class="rippleeffect r3"></span>
+            <span class="rippleeffect r4"></span>
+            <span class="rippleeffect r5"></span>
+            <span class="rippleeffect r6"></span>
+        </div>
+        <div class="flower__glass"></div>
+     </div>
+      
+     <div class="scene">
+        <div class="butterfly" style="--random: 0.73428;"></div>
+        <div class="butterfly" style="--random: 0.82130;"></div>
+        <div class="butterfly" style="--random: 0.46092;"></div>
+        <div class="butterfly" style="--random: 0.05981;"></div>
+        <div class="butterfly" style="--random: 0.20235;"></div>
+        <div class="butterfly" style="--random: 0.91763;"></div>
+        <div class="butterfly" style="--random: 0.34480;"></div>
+        <div class="butterfly" style="--random: 0.27659;"></div>
+        <div class="butterfly" style="--random: 0.08087;"></div>
+        <div class="butterfly" style="--random: 0.66670;"></div>
+        <div class="butterfly" style="--random: 0.39124;"></div>
+        <div class="butterfly" style="--random: 0.15907;"></div>
+      </div>
+     
+     <div class="footer"> 
+           <button><div>The End</div></button>
+       </div>
+      <a target="_blank" href="mailto:gauravgupta7916@gmail.com"><h5> &copy; Gaurav Gupta | Contact</h5></a>
+</footer>
+   <div class="resize-dialog">
+        <p>Window Resized. For better viewing experience open on Desktop</p><button id="reload-button" class="reload">Click here to reload</button>
+    </div>
+    <script src='./js/dev/jquery.min.js'></script>
+    <script src="./js/dev/ScrollMagic.min.js"></script>
+    <script src="./js/dev/addIndicators.min.js"></script>
+    <script src="./js/dev/animation.gsap.min.js"></script>
+    <script src="./js/dev/TweenLite.min.js"></script>
+    <script src="./js/dev/TweenMax.min.js"></script>
+    <script src="./js/dev/TimelineLite.min.js"></script>
+    <script src="./js/dev/CSSPlugin.min.js"></script>
+    <script src="./js/dev/BezierPlugin.min.js"></script>
+    <script src="./js/index.js"></script>
+    <script src="./js/responsive-rebuild.js"></script>
+    <script src="./js/intro.js"></script>
+    <script src="./js/frontend.js"></script>
+    <script src="./js/header.js"></script>
+    <script src="./js/header-extras.js"></script>
+    <script src="./js/backend.js"></script>
+    <script src="./js/devops.js"></script>
+    <script src="./js/android-elastic.js"></script>
+    <script src="./js/automation.js"></script>
+</body>
+</html>
